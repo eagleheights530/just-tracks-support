@@ -239,8 +239,8 @@ footer .sep { flex: 1 1 auto; }
 .steps li:nth-child(2) .ico { color: var(--ink-indigo); }
 .steps li:nth-child(3) .ico { color: var(--ink-orange); }
 
-.tile:nth-child(1) .ico { color: var(--ink-red); }
-.tile:nth-child(2) .ico { color: var(--ink-indigo); }
-.tile:nth-child(3) .ico { color: var(--ink-orange); }
-.tile:nth-child(4) .ico { color: var(--ink-red); }
-.tile:nth-child(5) .ico { color: var(--ink-indigo); }
+/* Three colours off the icon, cycling, so the grid never puts two of the same
+   beside each other whatever the column count turns out to be. */
+.tile:nth-child(3n+1) .ico { color: var(--ink-red); }
+.tile:nth-child(3n+2) .ico { color: var(--ink-indigo); }
+.tile:nth-child(3n)   .ico { color: var(--ink-orange); }
