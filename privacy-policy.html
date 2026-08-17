@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Just Tracks</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div class="wrap policy">
+
+  <h1>Privacy Policy</h1>
+  <p class="stamp">Just Tracks &middot; last updated 17 August 2026</p>
+
+  <p>
+    Just Tracks watches your Amtrak train and puts a countdown on your lock
+    screen before it leaves. This page describes everything it stores about you,
+    which is not much, and everywhere that goes.
+  </p>
+
+  <h2>There is no account</h2>
+  <p>
+    There is nothing to sign into. No email address, no password, no phone
+    number, no name. The app has no field to type any of them into.
+  </p>
+  <p>
+    The first time you open it, the app asks the server for an anonymous
+    identifier — something like <code>rider-4f2a9c81</code> — and keeps a token
+    for it in the iOS Keychain. That token is the whole of your identity here. It
+    says which trips are yours, and nothing else about you.
+  </p>
+
+  <h2>What is stored on the server</h2>
+  <ul>
+    <li>The trips you choose: the stations, the departure times, and which days
+      of the week repeat.</li>
+    <li>The push tokens Apple issues, which are what let the server raise and
+      update a Live Activity on your lock screen.</li>
+    <li>The identifier iOS gives this app for your device (Apple's
+      <em>identifier for vendor</em>), used to tell one of your devices from
+      another so a token from a deleted install stops being used. It is specific
+      to this app rather than to the hardware, and iOS resets it when you delete
+      the app.</li>
+    <li>Timestamps: when the anonymous account was created, and when the app last
+      spoke to the server.</li>
+    <li>A record of the cards sent to you, and the train times looked up to build
+      them, so the delay estimates can be checked against what actually
+      happened.</li>
+  </ul>
+
+  <h2>What is never collected</h2>
+  <ul>
+    <li><strong>Your location.</strong> The app never asks for it and does not
+      use it. It contains no location code at all. The stations it knows are the
+      ones you picked from a list.</li>
+    <li>Contacts, photos, calendars, health data, or anything else iOS would ask
+      your permission for.</li>
+    <li>Analytics, advertising identifiers, or trackers. There are no
+      third-party SDKs in the app of any kind.</li>
+    <li>Payment details. The app is free and sells nothing.</li>
+  </ul>
+
+  <h2>Your IP address</h2>
+  <p>
+    The server sees it while answering a request, as every web server does. It is
+    held in memory for one hour, to limit how many accounts a single address can
+    create, and then forgotten. It is not written to the database and it is not
+    linked to your trips. The hosting provider keeps its own request logs, as
+    hosting providers do.
+  </p>
+
+  <h2>Who else sees any of this</h2>
+  <ul>
+    <li><strong>Apple.</strong> Live Activity updates travel through the Apple
+      Push Notification service, so what is on the card — train number, station
+      names, times, delay — passes through Apple on its way to your lock
+      screen.</li>
+    <li><strong>Railway</strong>, which hosts the server.</li>
+    <li><strong>The train data feed.</strong> Times come from Amtrak's published
+      timetable and a public Amtrak tracking feed at transitdocs.com. The server
+      downloads the whole feed on a schedule; nothing about you is sent, and the
+      feed has no idea you exist.</li>
+  </ul>
+  <div class="note">
+    <p>Nothing is sold. Nothing is shared for advertising. There is no one
+      else.</p>
+  </div>
+
+  <h2>Deleting everything</h2>
+  <p>
+    In the app, tap the gear beside <strong>My Trips</strong>, then
+    <strong>Clear all saved trips</strong>. That erases your trips, your repeats,
+    your push tokens and the anonymous account itself from the server. It cannot
+    be undone, and there is no way to prove afterwards that the trips were yours.
+  </p>
+  <p>
+    Deleting the app removes the token from your Keychain, so the app can no
+    longer reach that account. iOS does not tell the server that an app has been
+    deleted, so the trips stay there, attached to an identifier nobody can reach
+    any more. If you want them actually gone, clear them before you delete the
+    app.
+  </p>
+
+  <h2>Children</h2>
+  <p>
+    The app is not directed at children under 13, and it collects nothing that
+    would identify one.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    Any change will be posted on this page, with a new date at the top.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about any of this: <a data-contact href="#">get in touch</a>.
+    <noscript>Email tahoetwentytwenty at gmail dot com.</noscript>
+  </p>
+
+  <footer>
+    <span>&copy; 2026 Just Tracks</span>
+    <span class="sep"></span>
+    <a href="index.html">Support</a>
+  </footer>
+
+</div>
+<script src="contact.js?v=1"></script>
+</body>
+</html>
