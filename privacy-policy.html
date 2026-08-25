@@ -12,7 +12,7 @@
 <div class="wrap policy">
 
   <h1>Privacy Policy</h1>
-  <p class="stamp">Just Tracks &middot; last updated 17 August 2026</p>
+  <p class="stamp">Just Tracks &middot; last updated 24 August 2026</p>
 
   <p>
     Just Tracks watches your Amtrak train and puts a countdown on your lock
@@ -78,10 +78,13 @@
       names, times, delay — passes through Apple on its way to your lock
       screen.</li>
     <li><strong>Railway</strong>, which hosts the server.</li>
-    <li><strong>The train data feed.</strong> Times come from Amtrak's published
-      timetable and a public Amtrak tracking feed at transitdocs.com. The server
-      downloads the whole feed on a schedule; nothing about you is sent, and the
-      feed has no idea you exist.</li>
+    <li><strong>The train data feeds.</strong> Times come from Amtrak's published
+      timetable and from two public Amtrak tracking feeds, at transitdocs.com and
+      amtraker.com. The server downloads them on a schedule, and asks
+      transitdocs.com about a particular train when somebody looks one up whose
+      journey is already over. Nothing about you is sent to any of them: they are
+      asked about trains, never about people, and they have no idea you
+      exist.</li>
   </ul>
   <div class="note">
     <p>Nothing is sold. Nothing is shared for advertising. There is no one
@@ -96,11 +99,16 @@
     be undone, and there is no way to prove afterwards that the trips were yours.
   </p>
   <p>
-    Deleting the app removes the token from your Keychain, so the app can no
-    longer reach that account. iOS does not tell the server that an app has been
-    deleted, so the trips stay there, attached to an identifier nobody can reach
-    any more. If you want them actually gone, clear them before you delete the
-    app.
+    Deleting the app does not delete anything here. iOS keeps the token in the
+    Keychain even after an app is removed, and it does not tell the server that
+    the app has gone — so your trips stay on the server, and reinstalling on the
+    same device picks up the same account with the same trips still on it. That
+    is deliberate: rebuilding or reinstalling should not lose your commute.
+  </p>
+  <p>
+    It also means deleting the app is not a way of erasing anything. If you want
+    your trips actually gone, use <strong>Reset app</strong> before you delete
+    it, or reinstall and use it then.
   </p>
 
   <h2>Children</h2>
